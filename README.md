@@ -103,6 +103,17 @@ I'm a **Software Engineer focused on Java backend development**, with experience
 </tr>
 </table>
 
+###  🤖 AI & LLM Development
+<table>
+<tr>
+<td align="center" width="110"><img src="https://skillicons.dev/icons?i=spring" width="45" alt="Spring AI"/><br/>Spring AI</td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/langchain" width="45" alt="LangChain4j"/><br/>LangChain4j</td>
+<td align="center" width="110">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" width="45" alt="OpenAI"/><br/>OpenAI
+</td>
+</tr>
+</table>
+
 </div>
 
 **Additional technologies**
